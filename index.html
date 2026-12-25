@@ -388,12 +388,12 @@ speechSynthesis.speak(msg);
     }
   };
   const style = document.createElement('style');
-  style.textContent = '.kg-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;padding:8px 12px 12px;background:#fffdf8;border-top:1px solid #eee2d4}.kg-nav a{color:#542c29;text-decoration:none;border:1px solid #e1d1b8;border-radius:18px;padding:5px 11px;font-size:14px;background:white}.kg-nav a:hover{background:#f7ecdb}#about,#school,#support,#contact,#donate{scroll-margin-top:170px}#donate .card p{margin:10px 0}';
+  style.textContent = '.kg-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;padding:8px 12px 12px;background:#fffdf8;border-top:1px solid #eee2d4}.kg-nav a{color:#542c29;text-decoration:none;border:1px solid #e1d1b8;border-radius:18px;padding:5px 11px;font-size:14px;background:white}.kg-nav a:hover{background:#f7ecdb}#about,#school,#rinpoche-message,#daily-news,#support,#contact,#donate{scroll-margin-top:170px}#donate .card p{margin:10px 0}';
   document.head.appendChild(style);
   const nav = document.createElement('nav');
   nav.className = 'kg-nav';
   nav.setAttribute('aria-label', 'Website navigation');
-  [['about','about'],['school','school'],['rinpoche','rinpoche'],['news','news'],['support','support'],['donate','donate'],['contact','contact']].forEach(function(item){
+  [['about','about'],['school','school'],['rinpoche-message','rinpoche'],['daily-news','news'],['support','support'],['donate','donate'],['contact','contact']].forEach(function(item){
     if (item[0] === 'donate' || document.getElementById(item[0])) {
       const a = document.createElement('a');
       a.href = '#' + item[0];
@@ -436,7 +436,7 @@ speechSynthesis.speak(msg);
   <!-- Kadampa Gumba: separate Tsok photo-and-text story. Paste immediately BEFORE </body>. -->
 <script>
 (function () {
-  const photoFile = 'C5CA14B1-8059-402E-A6B6-39405971FD5E.png';
+  const photoFile = 'tsok-offering.jpg';
   const tibetanOriginal = 'ཚོགས་མཆོད་ཀྱི་ཕན་ཡོན་གཙོ་བོ་ནི་དམ་ཚིག་ཉམས་ཆག་བསྐང་བ། སྒྲུབ་པའི་བར་ཆད་སེལ་བ། བསོད་ནམས་དང་ཡེ་ཤེས་ཀྱི་ཚོགས་གཉིས་བསག་པ། མཐར་བདེ་སྟོང་ཟུང་འཇུག་གི་ཡེ་ཤེས་ལ་གོམས་པ་བཅས་ཡིན། དེ་ལྟར་ན། ཚེས་བཅུ་དང་ཉེར་ལྔ་ལ་ཚོགས་མཆོད་འབུལ་བའི་གནད་ནི་ཚེས་གྲངས་ཙམ་ལ་མི་གནས་པར། རྒྱུད་ཀྱི་བཀའ་དང་། དམ་ཚིག་གི་བསླབ་བྱ། ཐབས་ཤེས་ཟུང་འཇུག་གི་ཉམས་ལེན་གསུམ་མཉམ་དུ་འདུས་པ་དེ་ཡིན།';
   const titles = {
     ne: 'त्सोग अर्पणको महत्त्व',
